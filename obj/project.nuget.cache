@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5LDBzQlNMu0=",
+  "success": true,
+  "projectFilePath": "/home/henak/vendmach/vendmach.csproj",
+  "expectedPackageFiles": [
+    "/home/henak/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

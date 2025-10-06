@@ -1,0 +1,14 @@
+/home/henak/vendmach/bin/Debug/net9.0/vendmach
+/home/henak/vendmach/bin/Debug/net9.0/vendmach.deps.json
+/home/henak/vendmach/bin/Debug/net9.0/vendmach.runtimeconfig.json
+/home/henak/vendmach/bin/Debug/net9.0/vendmach.dll
+/home/henak/vendmach/bin/Debug/net9.0/vendmach.pdb
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.GeneratedMSBuildEditorConfig.editorconfig
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.AssemblyInfoInputs.cache
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.AssemblyInfo.cs
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.csproj.CoreCompileInputs.cache
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.dll
+/home/henak/vendmach/obj/Debug/net9.0/refint/vendmach.dll
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.pdb
+/home/henak/vendmach/obj/Debug/net9.0/vendmach.genruntimeconfig.cache
+/home/henak/vendmach/obj/Debug/net9.0/ref/vendmach.dll
